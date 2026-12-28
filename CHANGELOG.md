@@ -13,18 +13,10 @@ headings in the `## [x.y.z] - YYYY-MM-DD` form.
 
 ## [1.0.5] - 2026-12-28
 
-Development and test changes only; the published plugin is unchanged.
-
-### Fixed
-
-- `package-lock.json` version was stale (1.0.2 vs 1.0.3); regenerated so
-  both agree.
+Development dependency updates only; no runtime changes.
 
 ### Changed
 
-- Dropped the `@homebridge/hap-nodejs` devDependency; the smoke test now
-  resolves HAP from Homebridge itself, so both CI legs test the copy
-  Homebridge actually runs.
 - Dependency updates (dev): @types/node 26.6.5 → 26.6.12, eslint 10.13.0 → 10.17.0, homebridge 2.4.0 → 2.6.0, rimraf 6.1.3 → 6.1.6, typescript-eslint 8.72.1 → 8.79.0
 
 ## [1.0.4] - 2026-10-28
