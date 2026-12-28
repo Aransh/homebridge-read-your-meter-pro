@@ -11,6 +11,8 @@ headings in the `## [x.y.z] - YYYY-MM-DD` form.
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-28
+
 Development and test changes only. Nothing here alters the published plugin, so
 these notes can ride along with whatever the next release turns out to be rather
 than warranting one of their own.
@@ -35,6 +37,7 @@ than warranting one of their own.
   version that was not really under test. HAP is now resolved from Homebridge's
   own location, so it is the same copy by construction on both the `homebridge@1`
   and `homebridge@2` CI legs.
+- Dependency updates (dev): @types/node 26.6.5 → 26.6.12, eslint 10.13.0 → 10.17.0, homebridge 2.4.0 → 2.6.0, rimraf 6.1.3 → 6.1.6, typescript-eslint 8.72.1 → 8.79.0
 
 ## [1.0.4] - 2026-10-28
 
@@ -305,7 +308,8 @@ First public prerelease.
   check that fails if the published tarball loses `dist/` or
   `config.schema.json`.
 
-[Unreleased]: https://github.com/Aransh/homebridge-read-your-meter-pro/compare/v1.0.3...HEAD
+[Unreleased]: https://github.com/Aransh/homebridge-read-your-meter-pro/compare/v1.0.5...HEAD
+[1.0.5]: https://github.com/Aransh/homebridge-read-your-meter-pro/compare/v1.0.4...v1.0.5
 [1.0.3]: https://github.com/Aransh/homebridge-read-your-meter-pro/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/Aransh/homebridge-read-your-meter-pro/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/Aransh/homebridge-read-your-meter-pro/compare/v1.0.0...v1.0.1
