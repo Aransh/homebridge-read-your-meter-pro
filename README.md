@@ -351,6 +351,16 @@ Releasing is a manual, deliberate act:
 3. Actions → **release** → *Run workflow*. Give it the tag (`v1.0.0`), tick
    **prerelease** for anything like `v1.0.0-beta.2`, and run it.
 
+For a dependency-update release, steps 1–2 can be skipped: run the workflow
+from `main` with the new tag and tick **override_version**. The workflow bumps
+`package.json`/`package-lock.json` and updates `CHANGELOG.md` — promoting the
+`Unreleased` notes if there are any, otherwise generating a section from the
+net change since the last tag — in one release commit pushed to `main` before
+publishing, and tags that commit. It is off by default: unticked, any mismatch
+between the tag, `package.json`, and `CHANGELOG.md` fails the run as before.
+Tick **dry run** together with it to preview the release commit and notes
+without committing, pushing, or publishing anything.
+
 The workflow re-runs the whole build on both Node versions, publishes to npm with
 provenance, then creates the tag and a GitHub release whose notes are that
 version's `CHANGELOG.md` section verbatim — the changelog is the source of truth,
