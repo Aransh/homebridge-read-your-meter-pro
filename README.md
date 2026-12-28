@@ -358,7 +358,12 @@ from `main` with the new tag and tick **override_version**. The workflow bumps
 net change since the last tag — in one release commit pushed to `main` before
 publishing, and tags that commit. It is off by default: unticked, any mismatch
 between the tag, `package.json`, and `CHANGELOG.md` fails the run as before.
-Tick **dry run** together with it to preview the release commit and notes
+Keep `Unreleased` entries release-note-sized: whatever is there ships
+verbatim as the GitHub release notes, and the workflow refuses sections
+over 900 characters of prose (dependency bullets excluded). A claim that
+nothing user-facing changed is also checked against the actual runtime
+dependency diff and fails the run if contradicted. Tick **dry run**
+together with it to preview the release commit and notes
 without committing, pushing, or publishing anything.
 
 The workflow re-runs the whole build on both Node versions, publishes to npm with
